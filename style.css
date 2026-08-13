@@ -1,0 +1,19 @@
+.borda{
+   border: solid 2px blue;
+   margin-left: 50px;
+   padding-top: 50PX;
+   margin-bottom: 50px;
+}
+
+.borda2{
+border: dashed 2px red;
+margin-top: 100px;
+padding: 15px 25px  ;
+
+
+}
+
+.borda3{
+border: dotted green;
+margin: 50px 75px 50px 100px;
+}
